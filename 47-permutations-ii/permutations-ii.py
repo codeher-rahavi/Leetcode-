@@ -9,16 +9,12 @@ class Solution:
                     p_copy.insert(i,n)
                     new_perms.append(p_copy)
             perms=new_perms
-        f={}
-        for i in perms:
-            key = tuple(i)
-            if key not in f:
-                f[key]=1
-            else:
-                f[key]+=1
-        
         arr=[]
-        for i in f:
-            arr.append(list(i))
-
-        return arr
+        for i in perms:
+            arr.append(tuple(i))
+        arr1= set(arr)
+        arr2=[]
+        for i in arr1:
+            arr2.append(list(i))
+        
+        return arr2
